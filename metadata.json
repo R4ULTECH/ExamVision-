@@ -1,0 +1,7 @@
+{
+  "name": "ExamVision",
+  "description": "A smart exam correction tool. Create answer keys, scan student answer sheets using the camera, and get instant AI-powered grading and reports.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
